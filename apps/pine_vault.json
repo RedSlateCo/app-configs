@@ -1,0 +1,34 @@
+{
+  "pine_vault": {
+    "updates": {
+      "android": {
+        "latestVersion": "1.4.6",
+        "minSupportedVersion": "1.3.0",
+        "forceUpdate": false,
+        "storeUrl": "https://play.google.com/store/apps/details?id=app.pinevault.passwordmanager.notes.vault",
+        "releaseNotes": "• Bug fixes and performance improvements."
+      },
+      "ios": {
+        "latestVersion": "1.4.6",
+        "minSupportedVersion": "1.3.0",
+        "forceUpdate": false,
+        "storeUrl": "https://apps.apple.com/app/id6803301447",
+        "releaseNotes": "• Bug fixes and performance improvements."
+      },
+      "macos": {
+        "latestVersion": "1.4.6",
+        "minSupportedVersion": "1.3.0",
+        "forceUpdate": false,
+        "storeUrl": "https://apps.apple.com/app/id6803301447",
+        "releaseNotes": "• Bug fixes and performance improvements."
+      },
+      "windows": {
+        "latestVersion": "1.4.6",
+        "minSupportedVersion": "1.3.0",
+        "forceUpdate": false,
+        "storeUrl": "https://www.pinevault.app",
+        "releaseNotes": "• Bug fixes and performance improvements."
+      }
+    }
+  }
+}

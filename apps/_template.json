@@ -1,0 +1,34 @@
+{
+  "<project_key>": {
+    "updates": {
+      "android": {
+        "latestVersion": "1.0.0",
+        "minSupportedVersion": "1.0.0",
+        "forceUpdate": false,
+        "storeUrl": "https://play.google.com/store/apps/details?id=<package_name>",
+        "releaseNotes": "• Initial release."
+      },
+      "ios": {
+        "latestVersion": "1.0.0",
+        "minSupportedVersion": "1.0.0",
+        "forceUpdate": false,
+        "storeUrl": "https://apps.apple.com/app/id<apple_app_id>",
+        "releaseNotes": "• Initial release."
+      },
+      "macos": {
+        "latestVersion": "1.0.0",
+        "minSupportedVersion": "1.0.0",
+        "forceUpdate": false,
+        "storeUrl": "https://apps.apple.com/app/id<apple_app_id>",
+        "releaseNotes": "• Initial release."
+      },
+      "windows": {
+        "latestVersion": "1.0.0",
+        "minSupportedVersion": "1.0.0",
+        "forceUpdate": false,
+        "storeUrl": "https://example.com",
+        "releaseNotes": "• Initial release."
+      }
+    }
+  }
+}
