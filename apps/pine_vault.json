@@ -2,11 +2,11 @@
   "pine_vault": {
     "updates": {
       "android": {
-        "latestVersion": "1.2.6",
+        "latestVersion": "1.4.6",
         "minSupportedVersion": "1.3.0",
         "forceUpdate": false,
         "storeUrl": "https://play.google.com/store/apps/details?id=app.pinevault.passwordmanager.notes.vault",
-        "releaseNotes": "• Bug fixes and performance improvement."
+        "releaseNotes": "• Bug fixes and performance improvements."
       },
       "ios": {
         "latestVersion": "1.4.6",
