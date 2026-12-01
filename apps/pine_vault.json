@@ -6,7 +6,7 @@
         "minSupportedVersion": "1.3.0",
         "forceUpdate": false,
         "storeUrl": "https://play.google.com/store/apps/details?id=app.pinevault.passwordmanager.notes.vault",
-        "releaseNotes": "• Bug fixes and performance improvements."
+        "releaseNotes": "• Bug fixes and performance improvement."
       },
       "ios": {
         "latestVersion": "1.4.6",
