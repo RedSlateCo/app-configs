@@ -6,28 +6,28 @@
         "minSupportedVersion": "1.3.0",
         "forceUpdate": false,
         "storeUrl": "https://play.google.com/store/apps/details?id=app.pinevault.passwordmanager.notes.vault",
-        "releaseNotes": "• Bug fixes and performance improvements."
+        "releaseNotes": "• In-App Update Prompts: Added soft and mandatory update dialogs with release notes and smart soft-update dismissal.\n• 3-State Notification Permissions: Added 3-state notification permission tracking with quick system settings redirect when denied.\n• Backup Storage Selection: Removed clipboard fallback when opening the backup folder and added direct .pvbk file selection.\n• Cloud Backup Hint Sync: Prioritized zip metadata for accurate password hints and improved restore flow reliability.\n• Navigation & Stability: Centralized management controller lifecycles across navigation tabs and upgraded grid rendering dependencies.\n• Branding & Copy Polish: Refined branding trademark symbols and default note, checklist, and slogan text."
       },
       "ios": {
         "latestVersion": "1.4.6",
         "minSupportedVersion": "1.3.0",
         "forceUpdate": false,
         "storeUrl": "https://apps.apple.com/app/id6803301447",
-        "releaseNotes": "• Bug fixes and performance improvements."
+        "releaseNotes": "• In-App Update Prompts: Added soft and mandatory update dialogs with release notes and smart soft-update dismissal.\n• 3-State Notification Permissions: Added 3-state notification permission tracking with quick system settings redirect when denied.\n• Backup Storage Selection: Removed clipboard fallback when opening the backup folder and added direct .pvbk file selection.\n• Cloud Backup Hint Sync: Prioritized zip metadata for accurate password hints and improved restore flow reliability.\n• Navigation & Stability: Centralized management controller lifecycles across navigation tabs and upgraded grid rendering dependencies.\n• Branding & Copy Polish: Refined branding trademark symbols and default note, checklist, and slogan text."
       },
       "macos": {
         "latestVersion": "1.4.6",
         "minSupportedVersion": "1.3.0",
         "forceUpdate": false,
         "storeUrl": "https://apps.apple.com/app/id6803301447",
-        "releaseNotes": "• Bug fixes and performance improvements."
+        "releaseNotes": "• In-App Update Prompts: Added soft and mandatory update dialogs with release notes and smart soft-update dismissal.\n• 3-State Notification Permissions: Added 3-state notification permission tracking with quick system settings redirect when denied.\n• Backup Storage Selection: Removed clipboard fallback when opening the backup folder and added direct .pvbk file selection.\n• Cloud Backup Hint Sync: Prioritized zip metadata for accurate password hints and improved restore flow reliability.\n• Navigation & Stability: Centralized management controller lifecycles across navigation tabs and upgraded grid rendering dependencies.\n• Branding & Copy Polish: Refined branding trademark symbols and default note, checklist, and slogan text."
       },
       "windows": {
         "latestVersion": "1.4.6",
         "minSupportedVersion": "1.3.0",
         "forceUpdate": false,
         "storeUrl": "https://www.pinevault.app",
-        "releaseNotes": "• Bug fixes and performance improvements."
+        "releaseNotes": "• In-App Update Prompts: Added soft and mandatory update dialogs with release notes and smart soft-update dismissal.\n• 3-State Notification Permissions: Added 3-state notification permission tracking with quick system settings redirect when denied.\n• Backup Storage Selection: Removed clipboard fallback when opening the backup folder and added direct .pvbk file selection.\n• Cloud Backup Hint Sync: Prioritized zip metadata for accurate password hints and improved restore flow reliability.\n• Navigation & Stability: Centralized management controller lifecycles across navigation tabs and upgraded grid rendering dependencies.\n• Branding & Copy Polish: Refined branding trademark symbols and default note, checklist, and slogan text."
       }
     }
   }
