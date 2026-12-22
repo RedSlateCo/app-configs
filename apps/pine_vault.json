@@ -2,32 +2,32 @@
   "pine_vault": {
     "updates": {
       "android": {
-        "latestVersion": "1.4.7",
+        "latestVersion": "1.5.0",
         "minSupportedVersion": "1.3.0",
         "forceUpdate": false,
         "storeUrl": "https://play.google.com/store/apps/details?id=app.pinevault.passwordmanager.notes.vault",
-        "releaseNotes": "• Periodic 3-Day Master PIN Check: Added periodic 3-day master PIN verification for enhanced vault security.\n• Dashboard Carousel Navigation: Added previous and next arrow buttons to the cards carousel on desktop and tablet layouts.\n• Subscription Action Loaders: Isolated button loading states for clearer feedback during subscription actions.\n• Biometric Cancellation Polish: Removed the false error snackbar when biometric authentication is cancelled.\n• Copy & Stability Improvements: Capitalized the Recycle Bin menu tile subtitle and improved overall stability."
+        "releaseNotes": "• Wide-Layout Add Form: Opens the add item form in a right-side panel on wide tablet screens.\n• Import & Restore Polish: Added progressive credential import loading and smoother backup restore animations.\n• Safer Card Sharing: Excluded credit details when sharing any card.\n• Link & Field Fixes: Opened credential URLs in the default browser and fixed sensitive field visibility toggles."
       },
       "ios": {
-        "latestVersion": "1.4.7",
+        "latestVersion": "1.5.0",
         "minSupportedVersion": "1.3.0",
         "forceUpdate": false,
         "storeUrl": "https://apps.apple.com/app/id6803301447",
-        "releaseNotes": "• Periodic 3-Day Master PIN Check: Added periodic 3-day master PIN verification for enhanced vault security.\n• Dashboard Carousel Navigation: Added previous and next arrow buttons to the cards carousel on desktop and tablet layouts.\n• Subscription Action Loaders: Isolated button loading states for clearer feedback during subscription actions.\n• Biometric Cancellation Polish: Removed the false error snackbar when biometric authentication is cancelled.\n• Copy & Stability Improvements: Capitalized the Recycle Bin menu tile subtitle and improved overall stability."
+        "releaseNotes": "• Wide-Layout Add Form: Opens the add item form in a right-side panel on wide iPad screens.\n• Import & Restore Polish: Added progressive credential import loading and smoother backup restore animations.\n• Face ID & File Access: Displayed the Face ID icon for biometric unlock and added native security-scoped file access.\n• Card Sharing & Fixes: Excluded credit details when sharing cards, opened links in the default browser, and fixed visibility toggles."
       },
       "macos": {
-        "latestVersion": "1.4.7",
+        "latestVersion": "1.5.0",
         "minSupportedVersion": "1.3.0",
         "forceUpdate": false,
         "storeUrl": "https://apps.apple.com/app/id6803301447",
-        "releaseNotes": "• Periodic 3-Day Master PIN Check: Added periodic 3-day master PIN verification for enhanced vault security.\n• Dashboard Carousel Navigation: Added previous and next arrow buttons to the cards carousel on desktop and tablet layouts.\n• Subscription Action Loaders: Isolated button loading states for clearer feedback during subscription actions.\n• Biometric Cancellation Polish: Removed the false error snackbar when biometric authentication is cancelled.\n• Copy & Stability Improvements: Capitalized the Recycle Bin menu tile subtitle and improved overall stability."
+        "releaseNotes": "• Wide-Layout Add Form: Opens the add item form in a right-side panel on wide desktop windows.\n• Import & Restore Polish: Added progressive credential import loading and smoother backup restore animations.\n• Native File Access: Added platform-native file access and security-scoped bookmark support.\n• Card Sharing & Fixes: Excluded credit details when sharing cards, opened links in the default browser, and fixed visibility toggles."
       },
       "windows": {
-        "latestVersion": "1.4.7",
+        "latestVersion": "1.5.0",
         "minSupportedVersion": "1.3.0",
         "forceUpdate": false,
         "storeUrl": "https://www.pinevault.app",
-        "releaseNotes": "• Periodic 3-Day Master PIN Check: Added periodic 3-day master PIN verification for enhanced vault security.\n• Windows Paywall Experience: Introduced a dedicated Windows paywall dialog with cross-platform sync instructions.\n• Dashboard Carousel Navigation: Added previous and next arrow buttons to the cards carousel on desktop and tablet layouts.\n• Subscription Action Loaders: Isolated button loading states for clearer feedback during subscription actions.\n• Copy & Stability Improvements: Capitalized the Recycle Bin menu tile subtitle and improved overall stability."
+        "releaseNotes": "• Wide-Layout Add Form: Opens the add item form in a right-side panel on desktop screens.\n• Import & Restore Polish: Added progressive credential import loading and smoother backup restore animations.\n• Windows Paywall Enhancements: Added download QR code, macOS App Store link, and \"All future updates\" row.\n• Card Sharing & Fixes: Excluded credit details when sharing cards, opened links in the default browser, and fixed visibility toggles."
       }
     }
   }
