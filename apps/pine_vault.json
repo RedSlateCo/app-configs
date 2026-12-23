@@ -2,32 +2,32 @@
   "pine_vault": {
     "updates": {
       "android": {
-        "latestVersion": "1.5.1",
+        "latestVersion": "1.5.2",
         "minSupportedVersion": "1.3.0",
         "forceUpdate": false,
         "storeUrl": "https://play.google.com/store/apps/details?id=app.pinevault.passwordmanager.notes.vault",
-        "releaseNotes": "• Overlay Close Button Alignment: Aligned the item overlay close button consistently across small and medium screen layouts.\n• Stability & Release Improvements: General stability fixes and release pre-flight hardening."
+        "releaseNotes": "• Tablet & Desktop Card Editor: Edit payment cards in a sleek two-tab pop-up with live preview\n• Biometric Setup Redesign: Refined biometric enable sheet for clearer, guided enrollment\n• Reminders Empty State: Added light and dark animated illustrations when no reminders exist\n• Credential Preview Fix: Display all custom fields on small screens and improve vault startup stability"
       },
       "ios": {
-        "latestVersion": "1.5.1",
+        "latestVersion": "1.5.2",
         "minSupportedVersion": "1.3.0",
         "forceUpdate": false,
         "storeUrl": "https://apps.apple.com/app/id6803301447",
-        "releaseNotes": "• Overlay Close Button Alignment: Aligned the item overlay close button consistently across small and medium screen layouts.\n• Stability & Release Improvements: General stability fixes and release pre-flight hardening."
+        "releaseNotes": "• Tablet & Desktop Card Editor: Edit payment cards in a sleek two-tab pop-up with live preview\n• Biometric Setup Redesign: Refined biometric enable sheet for clearer, guided enrollment\n• Reminders Empty State: Added light and dark animated illustrations when no reminders exist\n• Credential Preview Fix: Display all custom fields on small screens and improve vault startup stability"
       },
       "macos": {
-        "latestVersion": "1.5.1",
+        "latestVersion": "1.5.2",
         "minSupportedVersion": "1.3.0",
         "forceUpdate": false,
         "storeUrl": "https://apps.apple.com/app/id6803301447",
-        "releaseNotes": "• Overlay Close Button Alignment: Aligned the item overlay close button consistently across small and medium screen layouts.\n• Stability & Release Improvements: General stability fixes and release pre-flight hardening."
+        "releaseNotes": "• Tablet & Desktop Card Editor: Edit payment cards in a sleek two-tab pop-up with live preview\n• Biometric Setup Redesign: Refined biometric enable sheet for clearer, guided enrollment\n• Reminders Empty State: Added light and dark animated illustrations when no reminders exist\n• Credential Preview Fix: Display all custom fields on small screens and improve vault startup stability"
       },
       "windows": {
-        "latestVersion": "1.5.1",
+        "latestVersion": "1.5.2",
         "minSupportedVersion": "1.3.0",
         "forceUpdate": false,
         "storeUrl": "https://www.pinevault.app",
-        "releaseNotes": "• Overlay Close Button Alignment: Aligned the item overlay close button consistently across small and medium screen layouts.\n• Stability & Release Improvements: General stability fixes and release pre-flight hardening."
+        "releaseNotes": "• Tablet & Desktop Card Editor: Edit payment cards in a sleek two-tab pop-up with live preview\n• Biometric Setup Redesign: Refined biometric enable sheet for clearer, guided enrollment\n• Reminders Empty State: Added light and dark animated illustrations when no reminders exist\n• Credential Preview Fix: Display all custom fields on small screens and improve vault startup stability"
       }
     }
   }
